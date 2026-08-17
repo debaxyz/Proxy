@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Proxy",
+  "description": "A high-performance, secure VPN and proxy client supporting VLESS, VMess, Trojan, Shadowsocks, and WireGuard with activation management and advanced routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
